@@ -1,12 +1,12 @@
 # speech2text
 
-語音轉文字工具，使用 [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) 模型進行自動語音辨識，並將輸出轉換為繁體中文（台灣標準）。
+語音轉文字工具，使用 [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-0.6B) 模型進行自動語音辨識，並將輸出轉換為繁體中文。
 
 ## 功能
 
 - 自動偵測語言
 - 長音訊自動切段（每段 30 秒），避免 OOM
-- 使用 OpenCC 將簡體中文轉為繁體中文（台灣用語）
+- 使用 OpenCC 將簡體中文轉為繁體中文
 - 輸出 JSON 檔案，包含逐字稿與元資料
 
 ## 環境需求
